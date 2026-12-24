@@ -16,7 +16,7 @@ Department of Computer Science and Engineering
 ---
 
 > **Quick links for students**  
-> Lab schedule · Experiments list · Study materials · VirtualBox guides · Assessment
+> Lab schedule · Experiments list · Study materials · Content Beyond Syllabus · Assessment
 
 ---
 
@@ -50,7 +50,39 @@ Lab manuals, sample codes and guides will be uploaded here.
 
 ---
 
-## Useful Resources
+## Content Beyond Syllabus
+
+Optional resources for students who want to explore further.
+
+**Virtualization & Containers**
+- [Docker Official Get Started](https://docs.docker.com/get-started/) — lightweight alternative to full VMs
+- [VirtualBox Advanced Networking](https://www.virtualbox.org/manual/ch06.html) (NAT, Host-Only, Bridged)
+
+**Cloud Platforms**
+- AWS Free Tier / Google Cloud Free Tier / Azure for Students — practice creating VMs remotely
+- [Google Cloud Compute Engine Quickstart](https://cloud.google.com/compute/docs/quickstart)
+
+**Cluster & Orchestration**
+- [Build a multi-node Kubernetes cluster on VirtualBox](https://techbeatly.com/build-your-own-multi-node-kubernetes-cluster-with-ubuntu20-on-virtualbox/) (after basic VM cluster)
+- Simple Docker Swarm or basic load-balancing experiments
+
+**Videos & Guides**
+- [VirtualBox Official](https://www.virtualbox.org/)
+- [How to set up NAT Network + SSH](https://prowse.tech/virtualbox/)
+- YouTube: "How to Create a Network of Machines in VirtualBox with SSH Access"
+
+**Compiler Side (Advanced)**
+- [NPTEL Compiler Design](https://nptel.ac.in/courses/106105190)
+- Explore ANTLR or LLVM for modern parsing/code generation
+
+**Hands-on Ideas**
+- Create a small private cloud-like setup with multiple VMs
+- Experiment with file sharing, shared folders, and snapshots
+- Compare VirtualBox vs Docker for the same lab tasks
+
+---
+
+## Useful Resources (Core)
 
 **Compiler**  
 [NPTEL Compiler Design](https://nptel.ac.in/courses/106105190)
