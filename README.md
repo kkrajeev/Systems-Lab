@@ -1,145 +1,116 @@
 <div align="center">
 
-# Systems Lab
-### PCCSL607 · B.Tech Computer Science & Engineering
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:20C997,100:0D9488&height=180&section=header&text=Systems%20Lab&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=PCCSL607%20%C2%B7%20B.Tech%20CSE%20%C2%B7%20Semester%206&descAlignY=55&descSize=18"/>
 
-![Semester](https://img.shields.io/badge/Semester-S6-blue?style=flat-square)
-![Credits](https://img.shields.io/badge/Credits-2-green?style=flat-square)
-![Type](https://img.shields.io/badge/Type-Laboratory-orange?style=flat-square)
-![Marks](https://img.shields.io/badge/CIE%20%2B%20ESE-50%20%2B%2050-purple?style=flat-square)
+![Semester](https://img.shields.io/badge/Semester-S6-1E90FF?style=for-the-badge)
+![Credits](https://img.shields.io/badge/Credits-2-28A745?style=for-the-badge)
+![Lab](https://img.shields.io/badge/Type-Laboratory-FF8C00?style=for-the-badge)
+![Marks](https://img.shields.io/badge/CIE%2BESE-50%2B50-6F42C1?style=for-the-badge)
 
 **Government Engineering College Wayanad**  
 Department of Computer Science and Engineering
 
-**Faculty:** Prof. Rajeev K K & Prof. Roopa E  
-**Effective from:** 14 December 2026
+**Faculty:** Prof. Rajeev K K & Prof. Roopa E &nbsp;|&nbsp; **W.E.F.:** 14 Dec 2026
 
 </div>
 
 ---
 
-## About the Course
-
-Practical laboratory course for **B.Tech Sixth Semester** Computer Science students. It combines hands-on compiler construction (Lex, YACC, parsers, intermediate code) with virtualization and cloud fundamentals (VirtualBox / public cloud platforms).
+### About the Course
+Practical laboratory for **B.Tech Sixth Semester** CSE students. Combines compiler construction experiments (Lex, YACC, parsers, intermediate code) with virtualization and cloud basics using **VirtualBox** and public cloud platforms.
 
 ---
 
-## Lab Schedule
+### Lab Schedule
 
 | Day | Session |
 |-----|---------|
 | **Tuesday** | Afternoon — Systems Lab / Mini Project |
 | **Thursday** | Afternoon — Systems Lab / Mini Project |
 
-*(Exact afternoon timings follow the departmental timetable. Lab is conducted in the designated laboratory.)*
+*(Exact timings as per departmental timetable)*
 
 ---
 
-## Quick Facts
+### Course Snapshot
 
-| | |
-|---|---|
-| **Course Code** | PCCSL607 |
-| **Programme** | B.Tech (CSE) |
-| **Semester** | Sixth (S6) |
-| **Teaching Scheme** | 3 Practical hours / week |
-| **Credits** | 2 |
-| **CIE / ESE** | 50 / 50 |
-| **Exam Duration** | 2 hours 30 minutes |
-
----
-
-## Experiments
-
-### Compiler Construction
-1. Lexical analyzer in C (tokens, ignore whitespace & comments)
-2. Lex program — count lines, words and characters
-3. YACC specification for arithmetic expressions
-4. Calculator using Lex + YACC
-5. BNF → YACC + abstract syntax tree
-6. First and Follow sets
-7. Recursive descent parser
-8. Shift-reduce parser
-9. Constant propagation
-10. Intermediate code generation for expressions
-11. Backend: three-address code → simple assembly
-
-### Virtualization & Cloud
-12. Instantiate virtual machines (VirtualBox / public cloud)
-13. Set up a virtual machine cluster
-14. Hostname configuration and SSH for remote login
-15. Copy files between virtual machines
+| Item | Detail |
+|------|--------|
+| Course Code | PCCSL607 |
+| Programme | B.Tech CSE |
+| Teaching Scheme | 3 Practical hours / week |
+| Credits | 2 |
+| CIE / ESE | 50 / 50 |
+| Exam Duration | 2 hr 30 min |
 
 ---
 
-## Learning Outcomes
+### Experiments
 
-You will be able to:
-- Implement lexical and syntax analyzers using Lex and YACC
+**Compiler Construction**  
+1. Lexical analyzer in C &nbsp; 2. Lex — count lines/words/chars &nbsp; 3. YACC arithmetic expressions  
+4. Calculator (Lex + YACC) &nbsp; 5. BNF → YACC + AST &nbsp; 6. First & Follow sets  
+7. Recursive descent parser &nbsp; 8. Shift-reduce parser &nbsp; 9. Constant propagation  
+10. Intermediate code generation &nbsp; 11. Backend (TAC → assembly)
+
+**Virtualization & Cloud**  
+12. Instantiate VMs (VirtualBox / cloud) &nbsp; 13. Create VM cluster  
+14. Hostname & SSH setup &nbsp; 15. Copy files between VMs
+
+---
+
+### Learning Outcomes
+- Implement lexical and syntax analyzers with Lex & YACC
 - Build top-down and bottom-up parsers
-- Generate intermediate code for simple expressions
+- Generate intermediate code
 - Create and manage a cluster of virtual machines
-- Demonstrate data sharing and communication between VMs
+- Demonstrate data sharing between VMs
 
 ---
 
-## Study Materials
+### Study Materials
+Lab manuals, sample codes and guides will be uploaded here.
 
-Lab manuals, sample codes, observation notes and announcements will be uploaded here.
-
-**Folder structure (coming soon):**
-- `/lab-manual` — Official lab manual & instructions
-- `/sample-codes` — Lex, YACC and VM scripts
-- `/virtualization-guides` — Step-by-step VirtualBox / cloud guides
-- `/notes` — Additional notes and viva questions
-
-Check this section regularly for new uploads.
+| Folder | Content |
+|--------|---------|
+| `/lab-manual` | Official instructions |
+| `/sample-codes` | Lex, YACC & VM scripts |
+| `/virtualization-guides` | Step-by-step VirtualBox guides |
+| `/notes` | Viva questions & extras |
 
 ---
 
-## Useful Resources
+### Useful Resources
 
-### Compiler Construction
-- **NPTEL Compiler Design:** [https://nptel.ac.in/courses/106105190](https://nptel.ac.in/courses/106105190)
-- **YouTube (Lex + YACC practicals):** Search "Lex YACC calculator tutorial" or use Education 4u playlist linked in Compiler Design repo.
-- Books: *Lex & Yacc* (Levine et al.), *Engineering a Compiler* (Cooper & Torczon)
+**Compiler Tools**  
+[NPTEL Compiler Design](https://nptel.ac.in/courses/106105190)  
+Books: *Lex & Yacc* (Levine et al.), *Engineering a Compiler* (Cooper & Torczon)
 
-### Virtualization & Cloud
-- **Official VirtualBox:** [https://www.virtualbox.org/](https://www.virtualbox.org/)
-- **VirtualBox Download & Manual:** [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
-- **Good Tutorials:**
-  - [How to Install VirtualBox and set up a NAT Network and SSH](https://prowse.tech/virtualbox/)
-  - [Build a multi-node cluster on VirtualBox](https://techbeatly.com/build-your-own-multi-node-kubernetes-cluster-with-ubuntu20-on-virtualbox/) (adaptable for simple VM cluster)
-  - YouTube: "How to Create a Network of Machines in VirtualBox with SSH Access"
-- **Cloud Basics:** Any free tier of AWS / Google Cloud / Azure for creating VMs (Experiment 12).
+**Virtualization**  
+[VirtualBox Official](https://www.virtualbox.org/) &nbsp;|&nbsp; [Downloads](https://www.virtualbox.org/wiki/Downloads)  
+[NAT Network + SSH Guide](https://prowse.tech/virtualbox/)  
+[Multi-node cluster example](https://techbeatly.com/build-your-own-multi-node-kubernetes-cluster-with-ubuntu20-on-virtualbox/)
 
 ---
 
-## Beyond the Syllabus (Optional Advanced Topics)
-
-- Set up a small Kubernetes cluster on VirtualBox (after completing basic VM cluster).
-- Explore Docker containers as a lightweight alternative to full VMs.
-- Use cloud providers’ free tiers to practice the same experiments remotely.
-- Study basic networking concepts needed for multi-VM communication (NAT, Host-Only, Bridged adapters).
-- Papers / short reads on hypervisor types and modern cloud virtualization (available on IEEE Xplore / ACM Digital Library).
+### Beyond the Syllabus
+- Docker as a lightweight alternative to full VMs
+- Small Kubernetes cluster on VirtualBox
+- Cloud free-tier practice (AWS / GCP / Azure)
+- Networking basics for multi-VM communication
 
 ---
 
-## Assessment
+### Assessment
+**CIE (50):** Attendance 5 + Continuous Assessment 25 + Internal Exam 20  
+**ESE (50):** Procedure 10 + Execution 15 + Result 10 + Viva 10 + Record 5
 
-**Continuous Internal Evaluation (50 marks)**  
-Attendance (5) + Continuous Assessment — pre-lab, viva, record (25) + Internal Examination (20)
-
-**End Semester Examination (50 marks)**  
-Procedure (10) + Execution (15) + Result (10) + Viva (10) + Record (5)
-
-> **Note:** A duly certified record is mandatory for appearing in the end-semester examination. The external examiner will endorse the record.
+> Certified record is mandatory for the end-semester examination.
 
 ---
 
 <div align="center">
 
-*Lab manuals, sample codes and announcements will be posted in this repository.*  
-*Bookmark this page and check regularly.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,100:20C997&height=100&section=footer&text=Bookmark%20this%20page%20%26%20check%20regularly&fontSize=16&fontColor=ffffff"/>
 
 </div>
