@@ -16,7 +16,38 @@ Department of Computer Science and Engineering
 ---
 
 > **Quick links for students**  
-> Lab schedule · Experiments list · Study materials · Content Beyond Syllabus · Assessment
+> Lab schedule · **Syllabus** · Study materials · Content Beyond Syllabus · Assessment
+
+---
+
+## Syllabus
+
+**Download official syllabus:** [Systems-Lab-Syllabus.pdf](syllabus/Systems-Lab-Syllabus.pdf)  
+*(Upload the PDF to the `syllabus/` folder if it is not yet available.)*
+
+### Experiment Summary
+
+**Compiler Construction (1–11)**  
+1. Lexical analyzer in C  
+2. Lex — count lines, words, characters  
+3. YACC for arithmetic expressions  
+4. Calculator using Lex + YACC  
+5. BNF to YACC + abstract syntax tree  
+6. First & Follow sets  
+7. Recursive descent parser  
+8. Shift-reduce parser  
+9. Constant propagation  
+10. Intermediate code generation  
+11. Backend — three-address code to assembly
+
+**Virtualization & Cloud (12–15)**  
+12. Instantiate VMs (VirtualBox / public cloud)  
+13. Create a VM cluster  
+14. Hostname & SSH setup  
+15. Copy files between VMs
+
+**Course Outcomes**  
+Implement lexical and syntax analyzers, build parsers, generate intermediate code, and manage a cluster of virtual machines.
 
 ---
 
@@ -29,16 +60,6 @@ Department of Computer Science and Engineering
 
 ---
 
-## Experiments
-
-**Compiler Construction (1–11)**  
-Lexical analyzer, Lex, YACC calculator, parsers, First & Follow, intermediate code, backend.
-
-**Virtualization & Cloud (12–15)**  
-Create VMs, VM cluster, SSH setup, file copy between VMs.
-
----
-
 ## Study Materials
 
 Lab manuals, sample codes and guides will be uploaded here.
@@ -47,6 +68,7 @@ Lab manuals, sample codes and guides will be uploaded here.
 - `/sample-codes` — Lex, YACC & scripts
 - `/virtualization-guides` — VirtualBox step-by-step
 - `/notes` — Viva questions
+- `/syllabus` — Official syllabus PDF
 
 ---
 
@@ -55,41 +77,18 @@ Lab manuals, sample codes and guides will be uploaded here.
 Optional resources for students who want to explore further.
 
 **Virtualization & Containers**
-- [Docker Official Get Started](https://docs.docker.com/get-started/) — lightweight alternative to full VMs
-- [VirtualBox Advanced Networking](https://www.virtualbox.org/manual/ch06.html) (NAT, Host-Only, Bridged)
+- [Docker Official Get Started](https://docs.docker.com/get-started/)
+- [VirtualBox Advanced Networking](https://www.virtualbox.org/manual/ch06.html)
 
 **Cloud Platforms**
-- AWS Free Tier / Google Cloud Free Tier / Azure for Students — practice creating VMs remotely
-- [Google Cloud Compute Engine Quickstart](https://cloud.google.com/compute/docs/quickstart)
+- AWS / Google Cloud / Azure free tiers for remote VMs
 
 **Cluster & Orchestration**
-- [Build a multi-node Kubernetes cluster on VirtualBox](https://techbeatly.com/build-your-own-multi-node-kubernetes-cluster-with-ubuntu20-on-virtualbox/) (after basic VM cluster)
-- Simple Docker Swarm or basic load-balancing experiments
+- [Build a multi-node Kubernetes cluster on VirtualBox](https://techbeatly.com/build-your-own-multi-node-kubernetes-cluster-with-ubuntu20-on-virtualbox/)
 
 **Videos & Guides**
 - [VirtualBox Official](https://www.virtualbox.org/)
-- [How to set up NAT Network + SSH](https://prowse.tech/virtualbox/)
-- YouTube: "How to Create a Network of Machines in VirtualBox with SSH Access"
-
-**Compiler Side (Advanced)**
-- [NPTEL Compiler Design](https://nptel.ac.in/courses/106105190)
-- Explore ANTLR or LLVM for modern parsing/code generation
-
-**Hands-on Ideas**
-- Create a small private cloud-like setup with multiple VMs
-- Experiment with file sharing, shared folders, and snapshots
-- Compare VirtualBox vs Docker for the same lab tasks
-
----
-
-## Useful Resources (Core)
-
-**Compiler**  
-[NPTEL Compiler Design](https://nptel.ac.in/courses/106105190)
-
-**Virtualization**  
-[VirtualBox Official](https://www.virtualbox.org/)  
-[NAT Network + SSH Guide](https://prowse.tech/virtualbox/)
+- [NAT Network + SSH Guide](https://prowse.tech/virtualbox/)
 
 ---
 
