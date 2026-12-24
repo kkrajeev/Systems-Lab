@@ -83,15 +83,45 @@ You will be able to:
 
 ---
 
-## Resources
+## Study Materials
 
-- [NPTEL – Compiler Design](https://archive.nptel.ac.in/courses/106/105/106105190/)
-- [VirtualBox](https://www.virtualbox.org/)
+Lab manuals, sample codes, observation notes and announcements will be uploaded here.
 
-**Books**
-- *Engineering a Compiler* — Cooper & Torczon
-- *Lex & Yacc* — Levine, Mason & Brown
-- *Distributed and Cloud Computing* — Hwang, Dongarra & Fox
+**Folder structure (coming soon):**
+- `/lab-manual` — Official lab manual & instructions
+- `/sample-codes` — Lex, YACC and VM scripts
+- `/virtualization-guides` — Step-by-step VirtualBox / cloud guides
+- `/notes` — Additional notes and viva questions
+
+Check this section regularly for new uploads.
+
+---
+
+## Useful Resources
+
+### Compiler Construction
+- **NPTEL Compiler Design:** [https://nptel.ac.in/courses/106105190](https://nptel.ac.in/courses/106105190)
+- **YouTube (Lex + YACC practicals):** Search "Lex YACC calculator tutorial" or use Education 4u playlist linked in Compiler Design repo.
+- Books: *Lex & Yacc* (Levine et al.), *Engineering a Compiler* (Cooper & Torczon)
+
+### Virtualization & Cloud
+- **Official VirtualBox:** [https://www.virtualbox.org/](https://www.virtualbox.org/)
+- **VirtualBox Download & Manual:** [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
+- **Good Tutorials:**
+  - [How to Install VirtualBox and set up a NAT Network and SSH](https://prowse.tech/virtualbox/)
+  - [Build a multi-node cluster on VirtualBox](https://techbeatly.com/build-your-own-multi-node-kubernetes-cluster-with-ubuntu20-on-virtualbox/) (adaptable for simple VM cluster)
+  - YouTube: "How to Create a Network of Machines in VirtualBox with SSH Access"
+- **Cloud Basics:** Any free tier of AWS / Google Cloud / Azure for creating VMs (Experiment 12).
+
+---
+
+## Beyond the Syllabus (Optional Advanced Topics)
+
+- Set up a small Kubernetes cluster on VirtualBox (after completing basic VM cluster).
+- Explore Docker containers as a lightweight alternative to full VMs.
+- Use cloud providers’ free tiers to practice the same experiments remotely.
+- Study basic networking concepts needed for multi-VM communication (NAT, Host-Only, Bridged adapters).
+- Papers / short reads on hypervisor types and modern cloud virtualization (available on IEEE Xplore / ACM Digital Library).
 
 ---
 
@@ -109,7 +139,7 @@ Procedure (10) + Execution (15) + Result (10) + Viva (10) + Record (5)
 
 <div align="center">
 
-*Lab instructions, sample codes and announcements will be posted here.*  
-*Check regularly.*
+*Lab manuals, sample codes and announcements will be posted in this repository.*  
+*Bookmark this page and check regularly.*
 
 </div>
